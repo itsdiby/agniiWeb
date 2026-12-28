@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agniii — All-in-One Discord Bot Documentation</title>
+  <meta name="description" content="Official Agniii Web documentation & showcase for Agniii — Lavalink v4 Music Studio, Embers Economy, 14 Mini-Games, Moderation, Tickets, TempVC & Giveaways.">
+  <meta name="theme-color" content="#ff1744">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="bg-aurora"></div>
+  <div class="bg-grid"></div>
+  <canvas id="emberCanvas" class="bg-canvas"></canvas>
+
+  <div class="page-wrap">
+    <!-- Sticky Glass Navbar -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <img src="assets/favicon.svg" alt="Agniii logo">
+          <span>Agniii</span>
+          <span class="brand-tag">Docs</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#features">Features</a>
+          <a href="#docs">Commands</a>
+          <a href="#filters">Audio Studio</a>
+          <a href="#guides">Guides</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="search-trigger" id="openQuickSearch" type="button" aria-label="Quick search commands">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="label">Search docs...</span>
+            <span class="kbd">Ctrl K</span>
+          </button>
+          <a class="btn btn-primary btn-sm" id="navInvite" href="#" target="_blank" rel="noopener">
+            Add Bot
+          </a>
+          <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="reveal visible">
+            <div class="eyebrow">
+              <span class="pulse-dot"></span>
+              Lavalink v4 &nbsp;·&nbsp; MongoDB Atlas &nbsp;·&nbsp; Discord Components V2
+            </div>
+            <h1>
+              Everything your server needs, forged in <span class="gradient-text">crimson.</span>
+            </h1>
+            <p class="hero-sub">
+              <strong>Agniii</strong> brings a 40-command Music Studio, virtual Embers economy, 14 mini-games, smart moderation, HTML-transcript tickets, Join-to-Create TempVC, and giveaways — wrapped in modern Components V2 UI.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" id="heroInvite" href="#" target="_blank" rel="noopener">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>
+                Invite Agniii
+              </a>
+              <a class="btn btn-ghost" href="#docs">
+                Explore Documentation
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </a>
+            </div>
+            <div class="hero-stats" id="heroStats">
+              <div class="stat-pill"><div class="stat-val" id="statCmds">115+</div><div class="stat-label">Commands</div></div>
+              <div class="stat-pill"><div class="stat-val">40</div><div class="stat-label">Music Cmds</div></div>
+              <div class="stat-pill"><div class="stat-val">15</div><div class="stat-label">Audio Filters</div></div>
+              <div class="stat-pill"><div class="stat-val">9</div><div class="stat-label">Categories</div></div>
+            </div>
+          </div>
+
+          <!-- Interactive Discord Components V2 Preview -->
+          <div class="mockup-shell reveal visible">
+            <div class="mockup-topbar">
+              <div style="font-size:0.74rem;font-weight:600;color:var(--text-dim);">LIVE UI PREVIEW</div>
+              <div class="mockup-tabs" id="mockupTabs">
+                <button class="mockup-tab active" data-mock="music" type="button">Now Playing</button>
+                <button class="mockup-tab" data-mock="help" type="button">Help Menu</button>
+                <button class="mockup-tab" data-mock="economy" type="button">Economy</button>
+              </div>
+            </div>
+            <div class="discord-msg">
+              <div class="discord-author">
+                <div class="discord-avatar">A</div>
+                <div>
+                  <span class="discord-name">Agniii</span>
+                  <span class="discord-app-badge">APP</span>
+                  <span class="discord-time">Today at 10:42 PM</span>
+                </div>
+              </div>
+              <div class="v2-card" id="mockupCard"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Bento Grid -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">Core Systems</span>
+            <h2>Built like a flagship suite, not a basic bot</h2>
+            <p>Every module ships with interactive buttons, dropdown menus, persistent MongoDB storage, and unified aesthetic formatting.</p>
+          </div>
+
+          <div class="bento reveal">
+            <article class="bento-card span-2">
+              <div class="bento-icon">♪</div>
+              <h3>Lavalink v4 Music Studio</h3>
+              <p>Play YouTube, Spotify &amp; SoundCloud tracks with cover art, live progress bars, 15 studio filters, 8 EQ curves, free LRCLIB lyrics, smart radio autoplay, persistent playlists, DJ role checks, sleep timer, and 24/7 auto-standby.</p>
+              <div class="bento-tags">
+                <span class="tag crimson">40 Commands</span>
+                <span class="tag">15 Filters</span>
+                <span class="tag">8 EQ Curves</span>
+                <span class="tag">24/7 Standby</span>
+                <span class="tag">MongoDB Playlists</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-icon">◈</div>
+              <h3>Embers Economy</h3>
+              <p>Daily, weekly &amp; monthly streak perks, career jobs, fishing/mining, shop charms, rob shields, vaults &amp; virtual casino games.</p>
+              <div class="bento-tags">
+                <span class="tag crimson">Virtual Only</span>
+                <span class="tag">Leaderboards</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-icon">◆</div>
+              <h3>14 Mini-Games</h3>
+              <p>Tic-Tac-Toe (Minimax AI), Connect 4, Wordle, Hangman, Minesweeper, 2048, Battleship, Blackjack, Trivia &amp; Speed Duels.</p>
+              <div class="bento-tags">
+                <span class="tag crimson">Awards Embers</span>
+                <span class="tag">PvP &amp; AI</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-icon">⛨</div>
+              <h3>Smart Moderation</h3>
+              <p>Ban, tempban, softban, kick, mute, warn, purge, lock, hide &amp; nuke — with Confirm prompts, DM notices &amp; paginated case logs.</p>
+              <div class="bento-tags">
+                <span class="tag">Auto-Unban</span>
+                <span class="tag">Case IDs</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-icon">▤</div>
+              <h3>Tickets &amp; Transcripts</h3>
+              <p>Custom dropdown categories, claim/unclaim, reopen, standalone HTML transcripts, DM star ratings &amp; staff stats.</p>
+              <div class="bento-tags">
+                <span class="tag crimson">HTML Export</span>
+                <span class="tag">DM Reviews</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-icon">◉</div>
+              <h3>Join-to-Create TempVC</h3>
+              <p>One-command setup creates private temporary rooms with lock, hide, limit, permit, block, kick, transfer &amp; claim controls.</p>
+              <div class="bento-tags">
+                <span class="tag">Persistent Panel</span>
+                <span class="tag">Owner Controls</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-icon">✦</div>
+              <h3>Advanced Giveaways</h3>
+              <p>Required roles, minimum account age, bonus entries, pause/resume countdowns, live editing, rerolls &amp; giveaway bans.</p>
+              <div class="bento-tags">
+                <span class="tag">Bonus Entries</span>
+                <span class="tag">GBan</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Documentation Portal -->
+      <section class="section" id="docs">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">Interactive Reference</span>
+            <h2>Complete Command Documentation</h2>
+            <p>Search by command name, alias, permission, or description. Click any card for full syntax details, or hit Copy for instant use.</p>
+          </div>
+
+          <div class="docs-layout">
+            <aside class="docs-sidebar" id="docsSidebar" aria-label="Documentation categories"></aside>
+
+            <div class="docs-main">
+              <div class="docs-toolbar">
+                <div class="toolbar-top">
+                  <div class="search-box">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                    <input type="text" id="docSearch" placeholder="Search commands, aliases, or features (e.g. play, gstart, tempban)..." autocomplete="off">
+                  </div>
+                  <div class="syntax-toggle" id="syntaxToggle" role="group" aria-label="Command syntax style">
+                    <button type="button" class="active" data-mode="prefix">! Prefix</button>
+                    <button type="button" data-mode="slash">/ Slash</button>
+                  </div>
+                </div>
+                <div class="filter-row">
+                  <div class="filter-pills" id="permFilters">
+                    <button class="pill active" data-perm="all" type="button">All Perms</button>
+                    <button class="pill" data-perm="everyone" type="button">Everyone</button>
+                    <button class="pill" data-perm="manage" type="button">Manage / Staff</button>
+                    <button class="pill" data-perm="mod" type="button">Moderation</button>
+                    <button class="pill" data-perm="vc" type="button">Same VC / DJ</button>
+                    <button class="pill" data-perm="owner" type="button">Owner / Admin</button>
+                  </div>
+                  <span class="result-count" id="resultCount">0 commands</span>
+                </div>
+              </div>
+
+              <div class="cat-banner" id="catBanner"></div>
+              <div class="cmd-grid" id="cmdGrid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Music Audio Filter Studio -->
+      <section class="section" id="filters">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">Audio Filter Studio</span>
+            <h2>Powered by a Self-Managed Lavalink v4 Engine</h2>
+            <p>Unlike bots relying on overcrowded public nodes, Agniii runs on a private Lavalink v4 server managed directly by <a href="https://discord.com/users/1458798441839853571" target="_blank" rel="noopener" style="color:var(--accent-bright);font-weight:600;text-decoration:underline;">itsdiby</a> — built for crisp, uninterrupted audio.</p>
+          </div>
+
+          <!-- Dedicated Audio Engine Highlights -->
+          <div class="audio-engine-grid reveal" id="audioEngineGrid"></div>
+
+          <div class="section-head reveal" style="margin-top:52px;margin-bottom:28px;">
+            <span class="section-kicker">Real-Time DSP</span>
+            <h2 style="font-size:clamp(1.45rem,2.6vw,2rem);">15 One-Click Studio Sound Presets</h2>
+            <p>Click any preset card to copy its command straight to your clipboard, or switch live inside the Discord Now Playing dropdown.</p>
+          </div>
+          <div class="filter-grid reveal" id="filterGrid"></div>
+        </div>
+      </section>
+
+      <!-- Setup Guides -->
+      <section class="section" id="guides">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">Step-by-Step Guides</span>
+            <h2>Configure every system effortlessly</h2>
+            <p>Pick a module below to see the fastest setup flow from invite to production.</p>
+          </div>
+          <div class="guide-tabs reveal" id="guideTabs"></div>
+          <div class="guide-panel reveal" id="guidePanel"></div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-kicker">FAQ</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>Quick answers about permissions, voice behavior, MongoDB persistence, and virtual currency.</p>
+          </div>
+          <div class="faq-list reveal" id="faqList"></div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="section">
+        <div class="container">
+          <div class="cta-banner reveal">
+            <h2>Ready to ignite your <span class="gradient-text">Discord server?</span></h2>
+            <p>Add Agniii today and unlock Music Studio, Embers Economy, 14 mini-games, Moderation, Tickets, TempVC, and Giveaways in one sleek bot.</p>
+            <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+              <a class="btn btn-primary" id="ctaInvite" href="#" target="_blank" rel="noopener">Add Agniii to Discord</a>
+              <a class="btn btn-ghost" href="#docs">Browse All Commands</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="brand">
+          <img src="assets/favicon.svg" alt="Agniii">
+          <span>Agniii</span>
+          <span class="brand-tag">Docs</span>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#docs">Commands</a>
+          <a href="#filters">Audio Studio</a>
+          <a href="#guides">Guides</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-credit">
+          Mᴀᴅᴇ Bʏ <a href="https://discord.com/users/1458798441839853571" target="_blank" rel="noopener">ɪᴛꜱᴅɪʙʏ</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Command Detail Modal -->
+  <div class="modal-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <span class="cmd-cat-badge" id="modalCat">Category</span>
+          <h3 id="modalTitle" style="margin-top:8px;">!command</h3>
+        </div>
+        <button class="modal-close" id="closeCmdModal" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <p class="cmd-desc" id="modalDesc" style="font-size:0.93rem;"></p>
+      <div class="modal-field">
+        <label>Prefix Usage</label>
+        <div class="val"><span id="modalPrefix"></span><button class="copy-btn" data-copy-target="modalPrefix" type="button">Copy</button></div>
+      </div>
+      <div class="modal-field">
+        <label>Slash Command</label>
+        <div class="val"><span id="modalSlash"></span><button class="copy-btn" data-copy-target="modalSlash" type="button">Copy</button></div>
+      </div>
+      <div class="modal-field">
+        <label>Permission Required</label>
+        <div class="val" id="modalPerm" style="color:#ffd380;"></div>
+      </div>
+      <div class="modal-field">
+        <label>Aliases</label>
+        <div class="val" id="modalAliases" style="color:var(--text-muted);"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Search Modal (Ctrl+K) -->
+  <div class="modal-backdrop" id="quickModal" role="dialog" aria-modal="true" aria-label="Quick command search">
+    <div class="modal">
+      <div class="modal-head" style="margin-bottom:10px;">
+        <h3>Quick Search</h3>
+        <button class="modal-close" id="closeQuickModal" type="button" aria-label="Close search">&times;</button>
+      </div>
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" id="quickSearchInput" placeholder="Type any command, alias, or feature..." autocomplete="off">
+      </div>
+      <div class="quick-results" id="quickResults"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
